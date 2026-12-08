@@ -3,6 +3,7 @@
 TINY is a voice-to-voice conversational AI designed to help users practice and learn the Hausa language. 
 
 ## 📺 Demo
+https://github.com/user-attachments/assets/6f88f6a2-57b9-4f13-8f08-8a7415d227f8
 https://youtu.be/J18V6dE3tcU
 
 ## 🚀 What's New in V2?
